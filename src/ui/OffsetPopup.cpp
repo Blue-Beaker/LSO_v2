@@ -1,6 +1,6 @@
 #include "OffsetPopup.hpp"
 
-#include <cvolton.level-id-api/include/EditorIDs.hpp>
+#include <cvolton.level-id-api/EditorIDs.hpp>
 
 #include "../data/OffsetStorage.hpp"
 

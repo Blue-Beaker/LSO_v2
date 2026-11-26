@@ -35,7 +35,7 @@ class $modify(MyFMODAudioEngine, FMODAudioEngine) {
 
     // musicID - channel set in song trigger, musicID = -1-(channel), or initial channel (musicID=0)
     // channelID - internal channel ID, may be 1,2,3 etc... when triggered by a song trigger, or allocated randomly for the level-initial music
-    void queueStartMusic(gd::string path, float pitch,
+    void queueStartMusic(std::string path, float pitch,
                          float unknown, float volume, bool loop,
                          int start, int end, int fadeIn,
                          int fadeOut, int musicID, bool p10,
