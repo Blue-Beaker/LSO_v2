@@ -1,5 +1,8 @@
 #pragma once
 
+#include <map>
+#include <mutex>
+
 struct QueuedMusic {
     int timeRemainingMs;
     int musicID;

@@ -1,5 +1,7 @@
 #pragma once
 
+#include <unordered_set>
+
 // Tracks what channels has offset applied. The 'channel' is the internal channels used in FMODAudioEngine, not channels set in Song Triggers.
 class OffsetTracker final {
     std::unordered_set<int> channelsWithOffset;
